@@ -1,0 +1,2 @@
+Thư mục chứa dữ liệu của website (các file .json).
+Dữ liệu mẫu được tự tạo ở lần chạy đầu tiên.

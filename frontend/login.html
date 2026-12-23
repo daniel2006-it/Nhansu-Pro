@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đăng nhập - NhânSự Pro</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/shared/css/style.css">
+</head>
+<body>
+  <div class="login">
+    <section class="login-intro">
+      <div class="login-logo">
+        <span class="logo-box" data-icon="employees"></span>
+        <span>NhânSự Pro</span>
+      </div>
+      <div class="login-pitch">
+        <h2>Quản lý nhân sự gọn gàng, tất cả ở một nơi</h2>
+        <div class="features">
+          <div><span class="feature-box" data-icon="attendance"></span>Chấm công</div>
+          <div><span class="feature-box" data-icon="leaves"></span>Nghỉ phép</div>
+          <div><span class="feature-box" data-icon="payroll"></span>Bảng lương</div>
+          <div><span class="feature-box" data-icon="recruitment"></span>Tuyển dụng</div>
+        </div>
+      </div>
+      <div class="login-foot">Hệ thống nội bộ · Nhóm 5</div>
+    </section>
+
+    <main class="login-main">
+      <form id="login-form" class="login-card" method="post" novalidate>
+        <div>
+          <h1>Đăng nhập</h1>
+          <p class="muted">Dùng tài khoản công ty cấp cho bạn</p>
+        </div>
+        <label class="field">Email hoặc mã nhân viên
+          <input name="username" type="text" autocomplete="username" placeholder="Ví dụ: NV001" required autofocus>
+        </label>
+        <div class="field">
+          <label for="password">Mật khẩu</label>
+          <div class="password-box">
+            <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Nhập mật khẩu" required>
+            <button type="button" id="toggle-password" class="link-button">Hiện</button>
+          </div>
+        </div>
+        <div class="login-row">
+          <label class="check"><input name="remember" type="checkbox"> Ghi nhớ đăng nhập</label>
+          <button type="button" id="forgot" class="link-button">Quên mật khẩu?</button>
+        </div>
+        <div id="login-message" class="form-message" role="alert"></div>
+        <button class="button primary large" type="submit">Đăng nhập</button>
+        <p class="muted center small">Chưa có tài khoản? Liên hệ phòng Nhân sự.</p>
+      </form>
+    </main>
+  </div>
+  <script type="module" src="/shared/js/login.js"></script>
+</body>
+</html>

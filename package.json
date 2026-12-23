@@ -1,0 +1,19 @@
+{
+  "name": "nhom5-quan-ly-nhan-su",
+  "version": "1.0.0",
+  "description": "Website quan ly nhan su - Nhom 5 (HTML, CSS, JavaScript, Node.js, Express, JSON, bcryptjs, JWT)",
+  "main": "backend/server.js",
+  "private": true,
+  "scripts": {
+    "start": "node backend/server.js",
+    "seed": "node backend/utils/seed.js --reset"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
